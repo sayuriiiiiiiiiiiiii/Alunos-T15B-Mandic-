@@ -1,0 +1,149 @@
+<!doctype html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site informativo sobre ISTs</title>
+  <style>
+    :root{--accent:#0b6;--muted:#666;--card:#fff;--bg:#f7f7f8}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,#fff 0,#f0fff4);padding:24px 16px;border-bottom:1px solid #e6e6e6}
+    .container{max-width:960px;margin:24px auto;padding:0 16px}
+    h1{margin:0;font-size:1.5rem}
+    .intro{margin-top:8px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:20px}
+    @media(min-width:880px){.grid{grid-template-columns:2fr 320px}}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.05)}
+    h2{margin:0 0 8px 0;font-size:1.05rem}
+    ul{margin:8px 0 0 18px}
+    .muted{color:var(--muted);font-size:0.95rem}
+    footer{margin:28px 0 60px;color:var(--muted);font-size:0.9rem;text-align:center}/* QR controls */
+.qr-preview{display:flex;flex-direction:column;gap:8px;align-items:center}
+.row{display:flex;gap:8px}
+input[type=text], select{width:100%;padding:8px;border-radius:8px;border:1px solid #ddd}
+button{padding:8px 12px;border-radius:8px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+.small{font-size:0.9rem}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Site informativo sobre ISTs</h1>
+      <div class="intro">Informações básicas: formas de transmissão, prevenção, sintomas, o que fazer em caso de contato e tratamento. Conteúdo curto, confiável e para educação.</div>
+    </div>
+  </header>  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>O que são ISTs?</h2>
+        <p class="muted">Infecções Sexualmente Transmissíveis (ISTs) são infecções transmitidas por contato sexual — vaginal, anal e oral — ou por sangue e de mãe para filho. Exemplos: sífilis, HIV, gonorreia, clamídia, HPV, herpes genital, hepatites B e C.</p><h2>Sintomas comuns</h2>
+    <ul>
+      <li>Corrimento anormal, dor ao urinar, feridas/bolhas na região genital;</li>
+      <li>Coceira, sangramento ao sexo, dor pélvica;</li>
+      <li>Muitas ISTs podem ser assintomáticas — é por isso que o rastreio é importante.</li>
+    </ul>
+
+    <h2>Formas de transmissão</h2>
+    <ul>
+      <li>Contato sexual sem proteção (preservativos);</li>
+      <li>Compartilhamento de agulhas/seringas;</li>
+      <li>Transmissão vertical (mãe para bebê) e por transfusão de sangue (raro hoje em dia).</li>
+    </ul>
+
+    <h2>Prevenção</h2>
+    <ul>
+      <li>Uso correto de preservativo (camisinha) em todas as relações sexuais;</li>
+      <li>Vacinação (ex.: HPV, hepatite B);</li>
+      <li>Testagem regular e tratamento de parceiros;</li>
+      <li>Não compartilhar materiais perfurocortantes.</li>
+    </ul>
+
+    <h2>O que fazer se houver exposição ou sintomas</h2>
+    <ul>
+      <li>Procure atendimento em UBS, CAPS ou clínica especializada para avaliação e testes;</li>
+      <li>Evite relações sexuais até avaliação e tratamento;</li>
+      <li>Leve parceiros recentes para testagem e tratamento quando indicado.</li>
+    </ul>
+
+    <h2>Tratamento</h2>
+    <p class="muted">Algumas ISTs têm tratamento curativo (ex.: sífilis, clamídia, gonorreia com regimes adequados), outras têm manejo crônico (ex.: HIV, herpes). Siga sempre orientações médicas e complete o tratamento.</p>
+
+  </section>
+
+  <aside class="card">
+    <h2>Gerar QR Code</h2>
+    <p class="muted small">Use o QR para compartilhar este site ou qualquer link/texto rápido.</p>
+    <div class="row">
+      <input id="qrText" type="text" placeholder="Cole aqui o link ou texto (por padrão: este site)" />
+    </div>
+    <div class="row" style="margin-top:8px;">
+      <button id="genBtn">Gerar QR</button>
+      <button id="downloadBtn" style="background:#246;">Baixar</button>
+    </div>
+    <div class="qr-preview card" style="margin-top:12px;padding:12px;align-items:center">
+      <div id="qrcode"></div>
+      <div id="qrInfo" class="muted small">QR para: <span id="qrValue"></span></div>
+    </div>
+
+    <hr style="margin:14px 0;border:none;border-top:1px solid #eee" />
+    <h3 style="margin-top:0">Dicas de uso</h3>
+    <ul>
+      <li>Para compartilhar o site com impressos: gere o QR apontando para a URL pública do site;</li>
+      <li>Se quiser que o QR abra uma página específica (ex.: seção de prevenção), use a URL com âncora: <code>https://seusite.com/#prevencao</code>;</li>
+    </ul>
+  </aside>
+</div>
+
+<section style="margin-top:20px;" class="card">
+  <h2>Recursos e referências</h2>
+  <p class="muted">Procure sempre fontes oficiais (Ministério da Saúde, OMS) e serviços de saúde locais. Incentive testagem e vacinação. Conteúdo para educação — não substitui avaliação médica.</p>
+</section>
+
+<footer>
+  <div class="muted">Criado para educação — mantenha o conteúdo atualizado. Layout simples, fundo branco e endereço limpo para impressão.</div>
+</footer>
+
+  </main>  <!-- Biblioteca QRCode.js (CDN) -->  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>  <script>
+    // Inicializa com o link atual
+    const qDiv = document.getElementById('qrcode');
+    const qrText = document.getElementById('qrText');
+    const qrValue = document.getElementById('qrValue');
+    const defaultUrl = location.href;
+    let qrcode = null;
+
+    function make(qrStr){
+      qDiv.innerHTML = '';
+      qrcode = new QRCode(qDiv, {text: qrStr, width:180, height:180});
+      qrValue.textContent = qrStr;
+    }
+
+    // preenche input com a URL atual
+    qrText.value = defaultUrl;
+    make(defaultUrl);
+
+    document.getElementById('genBtn').addEventListener('click', ()=>{
+      const val = qrText.value.trim() || defaultUrl;
+      make(val);
+    });
+
+    document.getElementById('downloadBtn').addEventListener('click', ()=>{
+      // pega canvas / img gerado e baixa como png
+      const img = qDiv.querySelector('img');
+      // qrcode.js pode gerar img ou canvas; lidar com ambos
+      if(img){
+        const url = img.src;
+        const a = document.createElement('a');
+        a.href = url; a.download = 'qrcode.png';
+        document.body.appendChild(a); a.click(); a.remove();
+      } else {
+        const canvas = qDiv.querySelector('canvas');
+        if(!canvas) return alert('QR não encontrado');
+        const url = canvas.toDataURL('image/png');
+        const a = document.createElement('a');
+        a.href = url; a.download = 'qrcode.png';
+        document.body.appendChild(a); a.click(); a.remove();
+      }
+    });
+  </script></body>
+</html>
